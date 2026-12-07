@@ -1,0 +1,13 @@
+Proprietary Software License — Vinishu Shield iOS SDK
+
+Copyright (c) Vinishu. All rights reserved.
+
+Use, reproduction, and distribution of the Vinishu Shield iOS SDK — including this
+Swift Package Manager manifest and the binary XCFrameworks distributed via
+https://packages.vinishu.io — are governed exclusively by the Vinishu General Terms
+and Conditions (AGB) and Annex 4 (Mobile SDK):
+
+    https://dashboard.vinishu.io/legal
+
+No rights or licenses are granted under any open-source license except as expressly
+listed for third-party components in THIRD-PARTY-NOTICES.
