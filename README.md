@@ -23,14 +23,14 @@ printf '\nmachine packages.vinishu.io login token password %s\n' "$VINISHU_PACKA
 
 1. Open **File → Add Package Dependencies…**
 2. Enter: `https://github.com/vinishu-io/vinishu-shield-ios`
-3. Set the dependency rule to **Up to Next Minor Version** from `0.6.0` (or **Exact Version** `0.6.0`).
+3. Set the dependency rule to **Up to Next Minor Version** from `0.6.1` (or **Exact Version** `0.6.1`).
 4. Add the **`VinishuShield`** library product to your app target (not app extensions).
 
 Or in `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/vinishu-io/vinishu-shield-ios.git", from: "0.6.0"),
+    .package(url: "https://github.com/vinishu-io/vinishu-shield-ios.git", from: "0.6.1"),
 ]
 ```
 
